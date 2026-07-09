@@ -1,3 +1,4 @@
+登入 面板后， 点击 `站点管理` -> `管理` -> `节点` 进入节点管理页面，创建节点, 完成后点开新创建的节点，我们可以看到下图。
 
 <img width="860" height="1014" alt="image" src="https://github.com/user-attachments/assets/e17261d8-6bca-4b2e-a382-d4e95a8fdfb8" />
 
