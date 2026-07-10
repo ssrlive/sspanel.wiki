@@ -13,7 +13,18 @@
   curl -L https://github.com/ShadowsocksR-Live/overtls/raw/refs/heads/master/install/overtls-install-2026.sh -o overtls-install-2026.sh
   bash ./overtls-install-2026.sh install --use-sspanel yes
   ```
+- 脚本一番操作后，要求你输入 6 个重要参数， 如下图的 红色数字。
+  - 第1个是 节点的 域名，如果你确实为本主机准备了域名且DNS服务器也把该域名解析到了本主机，就使用域名；否则就直接敲回车跳过，直接使用本机的公网IP。
+  - 第2个是 overtls 服务端的监听端口，脚本根据空闲端口随意挑了一个，如果你想，就可以输入你指定的端口数字，它是给客户端使用的。
+  - 第3个是 随机生成的字符串，用于代表你节点的特殊路径，等以这个路径的传入请求就是 overtls 客户端请求，否则就是不相干的接入甚至是GFW探针流量。
+    你可以使用默认的字符串，也可以输入你自己指定的。
+  - 第4,5,6就是面板相关的设置了，三个都很重要，不能出错。参考上面第一图的讯息用红色数字 4,5,6 的指示，分别填正确 节点ID, 面板服务器地址（可能包含端口号），节点与面板通讯的token字符串。
+  - 六个参数都准备齐全后，回车等待安装完成。
 
 <img width="860" height="600" alt="image" src="https://github.com/user-attachments/assets/dd12ef92-6c39-4c00-8eb6-7872de158251" />
+
+- 安装完成后，脚本把最后的完整配置文件打印在屏幕上，如下图。
+- 把两个分隔线之间的数据，即红字 7 指示的部分，复制到剪贴板。然后把它覆盖粘贴到第一图所示的红字 7 的那个自定义配置编辑框。
+- 把节点服务端的 IP 或 域名，填写到 第一图 的 红字 1 指示的 `连接地址` 上, 就是第二图的 红字 1 指代那个域名或地址。
 
 <img width="860" height="800" alt="image" src="https://github.com/user-attachments/assets/b400bff4-2c0a-46f5-b5bf-8b6d288959f9" />
