@@ -56,15 +56,18 @@ curl -L https://github.com/ssrlive/tips/raw/refs/heads/master/tips/share_dir.sh 
 bash ./share_dir.sh /var/www www-data
 ```
 
-## 给当前主机的 公网IP 颁发 SSL 证书
+## 给当前主机的 公网IP 或者 域名 颁发 SSL 证书
 
 ```bash
 curl -L https://github.com/ssrlive/tips/raw/refs/heads/master/tips/pure-ip-cert.sh -o pure-ip-cert.sh
 chmod +x pure-ip-cert.sh
-bash ./pure-ip-cert.sh
+bash ./pure-ip-cert.sh 公网IP或域名
 ```
 
-证书的各种文件会被存储在 `~/.acme.sh/${hostaddr}_ecc` 目录下， 其中 `${hostaddr}` 是你当前主机的公网 IP 地址。
+证书的各种文件会被存储在 `~/.acme.sh/${hostaddr}_ecc` 目录下， 其中 `${hostaddr}` 是你当前主机的公网 IP 地址或域名。
+
+> [!NOTE]
+> 如果你要给 `域名` 颁发证书，那么这个域名必须正式由你拥有，并且它也已经解析到你这个主机上了。
 
 ## **部署 SSPanel**
 
