@@ -6,7 +6,13 @@
 
 <img width="860" height="1014" alt="image" src="https://github.com/user-attachments/assets/e17261d8-6bca-4b2e-a382-d4e95a8fdfb8" />
 
-# 在节点 VPS 上开始安装 overtls 节点服务端
+## 在节点 VPS 上开始安装 overtls 节点服务端
+
+- 登入节点 VPS, 下载 overtls 节点脚本，并执行下列命令就开始安装了。
+  ```bash
+  curl -L https://github.com/ShadowsocksR-Live/overtls/raw/refs/heads/master/install/overtls-install-2026.sh -o overtls-install-2026.sh
+  bash ./overtls-install-2026.sh install --use-sspanel yes
+  ```
 
 <img width="860" height="600" alt="image" src="https://github.com/user-attachments/assets/dd12ef92-6c39-4c00-8eb6-7872de158251" />
 
