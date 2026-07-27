@@ -1,6 +1,6 @@
 ## 订阅 链接 格式
 
-curl https://7.1.2.7:943/sub/7f5238cdf9f23c15/anytls | jq
+`curl https://7.1.2.7:943/sub/7f5238cdf9f23c15/anytls | jq`
 
 ```json
 {
@@ -16,7 +16,7 @@ curl https://7.1.2.7:943/sub/7f5238cdf9f23c15/anytls | jq
 }
 ```
 
-curl https://7.1.2.7:943/sub/7f5238cdf9f23c15/overtls | jq
+`curl https://7.1.2.7:943/sub/7f5238cdf9f23c15/overtls | jq`
 
 ```json
 {
