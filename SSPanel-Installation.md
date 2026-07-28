@@ -43,7 +43,7 @@ sudo systemctl restart php8.5-fpm
 
 > 如何刪除舊版 PHP? 比如 `php8.3`, 可以使用命令 `sudo apt remove 'php8.3*' -y` 然後 `sudo apt autoremove -y` 來刪除所有舊版 PHP 相關的包。
 
-參考文章： https://portal.databasemart.com/kb/a2136/how-to-install-php-8_1-for-nginx-on-ubuntu-20_04.aspx
+參考文章： https://wiki.crowncloud.net/?How_to_Install_PHP_8_5_on_Ubuntu_22_04
 
 ## 把 `/var/www` 的读写权限自动共享给 `你自己` 和 账号 `www-data`
 
