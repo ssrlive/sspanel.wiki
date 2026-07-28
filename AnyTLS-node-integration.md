@@ -41,4 +41,5 @@
 
 如果一切顺利，在一两分钟后，从 `管理员` 模式， 返回 `用户中心` 的普通用户模式，点开 `使用` -> `节点` ，看到如下图那样， 节点由红变绿，鼠标移动到上面还出现 二维码，那么就是成功了。
 
-<img width="843" height="826" alt="image" src="https://github.com/user-attachments/assets/595314c1-8b96-48b3-a5f3-cdf85d1303dd" />
+<img width="880" height="772" alt="image" src="https://github.com/user-attachments/assets/46a1b1e1-a0c0-494a-aa61-87f01c0ae4e7" />
+
